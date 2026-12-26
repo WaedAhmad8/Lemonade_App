@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_color">#1E1205</color>
+    <color name="top_bar_bg">#1E1205</color>
+    <color name="top_bar_text">#1E1205</color>
+    <color name="card_bg">#90F2C2</color>
+    <color name="text_color">#E6D9C6</color>
+</resources>
